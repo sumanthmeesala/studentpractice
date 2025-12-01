@@ -34,8 +34,8 @@ class LearningApplicationTests {
 		Student student = new Student();
 		try {
 			String value = studentService.saveStudent(student, true);
-		} catch (Exception e) {
-
+		} catch (Exception exception) {
+			System.out.println("jhvdjfh");
 		}
 
 	}
